@@ -1,0 +1,11 @@
+jupyter
+ipykernel
+langchain
+langchain-anthropic
+langchain-openai
+langchain-voyageai
+voyageai
+numpy
+pydantic
+python-dotenv
+tqdm
